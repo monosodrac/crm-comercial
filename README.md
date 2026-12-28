@@ -9,8 +9,8 @@ CRM comercial para quem vende conversando: quadro de oportunidades, funil de lig
 **Experimente sem criar conta em nada:**
 
 ```bash
-git clone https://github.com/monosodrac/funil-crm.git
-cd funil-crm
+git clone https://github.com/monosodrac/crm-comercial.git
+cd crm-comercial
 npm ci
 npm run dev
 ```
