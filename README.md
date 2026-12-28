@@ -6,7 +6,7 @@ CRM comercial para quem vende conversando: quadro de oportunidades, funil de lig
 
 ![Quadro de oportunidades](docs/oportunidades.png)
 
-**[▶ Ver a demonstração online](https://crm-comercial-zeta-beige.vercel.app)** (dados fictícios; o primeiro carregamento leva alguns segundos)
+**[▶ Ver a demonstração online](https://sodrac-crm-comercial.vercel.app)** (dados fictícios; o primeiro carregamento leva alguns segundos)
 
 Ou rode na sua máquina, sem criar conta em nada:
 
