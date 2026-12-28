@@ -6,7 +6,9 @@ CRM comercial para quem vende conversando: quadro de oportunidades, funil de lig
 
 ![Quadro de oportunidades](docs/oportunidades.png)
 
-**Experimente sem criar conta em nada:**
+**[▶ Ver a demonstração online](https://crm-comercial-zeta-beige.vercel.app)** (dados fictícios; o primeiro carregamento leva alguns segundos)
+
+Ou rode na sua máquina, sem criar conta em nada:
 
 ```bash
 git clone https://github.com/monosodrac/crm-comercial.git
