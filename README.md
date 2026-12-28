@@ -63,7 +63,7 @@ flowchart LR
   APP -->|consultas e funções| DB
   RT -->|mudanças ao vivo| APP
   APP -->|fotos| ST
-  APP -.sem .env.-> DEMO
+  APP -.->|"sem .env"| DEMO
   CLAUDE[Claude] -->|MCP + OAuth| API[api/mcp.ts na Vercel] --> DB
   WA[WhatsApp] <--> CW[Chatwoot] <--> N8N[n8n + IA] --> DB
 ```
